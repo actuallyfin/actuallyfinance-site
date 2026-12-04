@@ -17,16 +17,16 @@
             "indicatorCount": 5,
             "signalScore": "1.0",
             "triggerScore": "2.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_1_retail_sales": {
@@ -42,16 +42,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_2_industrial_production": {
@@ -67,16 +67,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_3_retail_or_industrial": {
@@ -92,16 +92,16 @@
             "indicatorCount": 2,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_4_employment": {
@@ -117,16 +117,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_5_income_or_housing": {
@@ -142,16 +142,16 @@
             "indicatorCount": 2,
             "signalScore": "1.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_6_unrate": {
@@ -167,16 +167,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         }
       }
@@ -198,16 +198,16 @@
             "indicatorCount": 5,
             "signalScore": "1.0",
             "triggerScore": "2.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_1_retail_sales": {
@@ -223,16 +223,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_2_industrial_production": {
@@ -248,16 +248,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_3_retail_or_industrial": {
@@ -273,16 +273,16 @@
             "indicatorCount": 2,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_4_employment": {
@@ -298,16 +298,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_5_income_or_housing": {
@@ -323,16 +323,16 @@
             "indicatorCount": 2,
             "signalScore": "1.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_6_unrate": {
@@ -348,16 +348,16 @@
             "indicatorCount": 1,
             "signalScore": "0.0",
             "triggerScore": "1.0",
-            "latestPriceDate": "2026-12-02",
-            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796169600&period2=1796342400&interval=1d&filter=history&frequency=1d",
+            "latestPriceDate": "2026-12-03",
+            "priceSourceUrl": "https://finance.yahoo.com/quote/SPY/history/?period1=1796256000&period2=1796428800&interval=1d&filter=history&frequency=1d",
             "latestMacroReleaseDate": "2026-11-25",
-            "spyClose": "738.86",
-            "spySma200": "731.88",
+            "spyClose": "739.18",
+            "spySma200": "732.18",
             "recentTrendHeader": "200D SMA",
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from daily returns. Idle capital earns the cash proxy return; Sharpe and Sortino are calculated on excess returns over that same cash series. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         }
       }
@@ -390,7 +390,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_1_retail_sales": {
@@ -415,7 +415,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_2_industrial_production": {
@@ -440,7 +440,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_3_retail_or_industrial": {
@@ -465,7 +465,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_4_employment": {
@@ -490,7 +490,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_5_income_or_housing": {
@@ -515,7 +515,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_6_unrate": {
@@ -540,7 +540,7 @@
             "tradeCostLabel": "0 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. Trading costs are set to 0 bps.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         }
       }
@@ -571,7 +571,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_1_retail_sales": {
@@ -596,7 +596,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_2_industrial_production": {
@@ -621,7 +621,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_3_retail_or_industrial": {
@@ -646,7 +646,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_4_employment": {
@@ -671,7 +671,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_5_income_or_housing": {
@@ -696,7 +696,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         },
         "pe_gtt_6_unrate": {
@@ -721,7 +721,7 @@
             "tradeCostLabel": "10 bps bid/ask",
             "statsNote": "Stats are computed from monthly returns. The trend signal updates at month-end; idle capital earns the compounded monthly cash proxy return. Sharpe and Sortino are calculated on excess returns over cash. A 10 bps bid/ask spread is modeled as a 5 bps one-way cost whenever a strategy changes between equity and cash.",
             "lastUpdateCheck": "2026-12-03",
-            "nextMacroReleaseDate": "2026-12-04"
+            "nextMacroReleaseDate": "Est. 2026-12-06"
           }
         }
       }
