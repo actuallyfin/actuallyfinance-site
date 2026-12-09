@@ -14,7 +14,7 @@
   "trigger_score": 2.0,
   "max_score": 6.0,
   "spy_close": 724.3599853515625,
-  "spy_sma_200": 732.8419436645507,
+  "spy_sma_200": 732.8419458007812,
   "trend_rule_label": "200D SMA",
   "trend_rule_text": "200-day simple moving average, checked daily",
   "trend_tile_label": "SPY ETF vs 200D SMA",
