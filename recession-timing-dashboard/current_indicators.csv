@@ -4,4 +4,4 @@ retail_sales,Real Retail Sales Growth,YoY growth below 0%,1.0,220388.39049033078
 industrial_production,Industrial Production Growth,YoY growth below 0%,1.0,102.2902,0.0,2026-11,2026-12-16,Est. 2027-01-16,0.018409794396915036,False,0.0,Clear,good,https://fred.stlouisfed.org/graph/?g=3atC
 employment,Employment Growth,Labor-force-adjusted YoY growth below 0%,0.0,0.9337497434092842,0.0,2026-11,2026-12-04,Est. 2027-01-04,0.0110784998736142,False,0.0,Not used,neutral,https://fred.stlouisfed.org/graph/?g=3au3
 real_income,Real Personal Income Growth,YoY growth below 3%,1.0,21031.219,0.03,2026-10,2026-11-25,2026-12-23,0.009316802677380442,True,1.0,Tripped,bad,https://fred.stlouisfed.org/graph/?g=3aud
-housing_starts,Housing Starts Growth,Labor-force-adjusted YoY growth below -10%,1.0,0.007669187909750824,-0.1,2026-10,2026-12-04,2026-12-23,-0.003358227409530068,False,0.0,Clear,good,https://fred.stlouisfed.org/graph/?g=3aud
+housing_starts,Housing Starts Growth,Labor-force-adjusted YoY growth below -10%,1.0,0.00698513240080936,-0.1,2026-11,2026-12-17,2026-12-23,-0.091397914223455,False,0.0,Clear,good,https://fred.stlouisfed.org/graph/?g=3aud
